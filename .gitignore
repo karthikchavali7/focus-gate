@@ -5,3 +5,5 @@ local.properties
 *.iml
 .idea/
 *.apk
+platform-tools/
+platform-tools.zip
