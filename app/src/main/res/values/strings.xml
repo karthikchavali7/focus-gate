@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Focus Gate</string>
+    <string name="service_label">Focus Gate blocker</string>
+    <string name="service_description">Closes Instagram, X and YouTube (and their websites) once your total screen time for the day passes your limit. WhatsApp is never blocked. Focus Gate only reads which app or website is open. It never reads your messages or sends anything off the phone.</string>
+</resources>
